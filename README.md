@@ -26,30 +26,28 @@ El objetivo es mover la canasta 🧺 para atrapar las flores 🌸 que caen desde
 - Escape → Volver al menú principal
 
 # Estructura del proyecto
-atrapa_la_flor/
-│── main.py        # Código principal del juego
-│── flor.png       # Imagen de la flor que cae
-│── canasta.png    # Imagen de la canasta
-│── corazon.png    # Imagen del corazón para mostrar vidas
-│── README.md      # Este archivo
+    atrapa_la_flor/
+    │── main.py        # Código principal del juego
+    │── flor.png       # Imagen de la flor que cae
+    │── canasta.png    # Imagen de la canasta
+    │── corazon.png    # Imagen del corazón para mostrar vidas
+    │── README.md      # Este archivo
 
 # Instalación
 
 - Asegúrate de tener Python 3.8+ instalado.
 
 - Instala la librería PyGame:
-
-    - pip install pygame
-
-    - O puedes usar el archivo requirements.txt con el comando:
-        - pip install -r requirements.txt
+-     pip install pygame
+- O puedes usar el archivo requirements.txt con el comando:
+-     pip install -r requirements.txt
 
 
 - Descarga este repositorio o copia los archivos en una carpeta.
 
 - Ejecuta el juego con:
 
-python main.py
+-     python main.py
 
 # Ideas para mejorar
 
@@ -62,3 +60,4 @@ python main.py
 - Guardar el puntaje máximo en un archivo.
 
 ---
+
